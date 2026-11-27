@@ -1,0 +1,254 @@
+{
+  "project": "Mahabharata AI Film",
+  "master_runtime_seconds": 50400,
+  "runtime_start_event": "Shantanu's story begins",
+  "runtime_end_event": "Pandavas' final journey, Yudhishthira's hell vision/test, and canonical ending from selected Vyasa Mahabharata base text",
+  "pre_runtime": {
+    "already_completed_through": "Puru enthroned",
+    "bridge_to": "Shantanu enthroned",
+    "bridge_max_minutes_per_person": 3,
+    "count_toward_master_runtime": false
+  },
+  "clip_duration_seconds": 10,
+  "daily_target_minutes": {
+    "minimum": 10,
+    "maximum": 20,
+    "default": 10
+  },
+  "daily_target_clips": {
+    "minimum": 60,
+    "maximum": 120
+  },
+  "daily_target_is_guaranteed": false,
+  "language": "Hindi",
+  "visual_style": "premium photorealistic live-action theatrical CGI/VFX",
+  "on_screen_text": false,
+  "director_engine": {
+    "enabled": true,
+    "mode": "original_cinematic_epic",
+    "influences_as_broad_principles_only": [
+      "emotional spectacle",
+      "visual clarity",
+      "suspense and mystery",
+      "large-scale staging",
+      "intimate human reactions",
+      "motivated camera movement",
+      "disciplined pacing"
+    ],
+    "must_decide_per_beat": [
+      "scene_type",
+      "clip_count",
+      "shot_size",
+      "camera_angle",
+      "camera_motion",
+      "lighting",
+      "blocking",
+      "production_design",
+      "vfx",
+      "transition",
+      "hindi_narration",
+      "hindi_dialogue",
+      "lip_sync",
+      "continuity_references",
+      "negative_prompt",
+      "quality_checks"
+    ]
+  },
+  "quality_gate": {
+    "require_playable_video": true,
+    "require_exact_clip_duration": true,
+    "reject_visible_text_or_watermarks": true,
+    "check_character_continuity": true,
+    "check_story_relevance": true,
+    "failed_output_action": "regenerate_with_targeted_fix",
+    "uncertain_output_action": "human_review",
+    "text_check_scope": "generated_footage_only; approved Book Name/Current Name caption is added separately in final edit"
+  },
+  "publishing": {
+    "auto_upload": false,
+    "requires_youtube_oauth": true,
+    "requires_explicit_publish_mode": true
+  },
+  "provider": {
+    "type": "not_configured",
+    "api_key_required": true,
+    "never_embed_secrets_in_app_or_git": true
+  },
+  "feature_film_direction": {
+    "target": "cohesive_premium_theatrical_feature_not_obviously_ai_generated",
+    "sequence_first_planning": true,
+    "require_performance_direction": true,
+    "require_cinematography_and_edit_plan": true,
+    "review_clips_as_continuous_sequences": true,
+    "anti_ai_artifact_checks": [
+      "face_identity_drift",
+      "waxy_skin",
+      "malformed_hands",
+      "duplicate_people",
+      "warped_or_floating_props",
+      "impossible_physics",
+      "rubbery_motion",
+      "flicker",
+      "morphing_backgrounds",
+      "fake_crowd_loops",
+      "synthetic_lip_sync",
+      "audio_mismatch"
+    ],
+    "casting": {
+      "preserve_user_selected_actor_character_pairs": true,
+      "lock_approved_identity_references": true,
+      "no_new_face_or_actor_assignment_without_user_approval": true,
+      "other_roles_require_user_selected_or_approved_actor": true,
+      "no_random_ai_face_generation_for_unassigned_roles": true,
+      "exact_real_person_likeness_subject_to_model_capability_rights_consent_and_platform_rules": true,
+      "require_user_approval_before_alternative_casting": true
+    }
+  },
+  "location_presentation": {
+    "generated_footage_text": false,
+    "editorial_bottom_caption": true,
+    "caption_fields": [
+      "Book Name",
+      "Current Name"
+    ],
+    "show_present_day_visuals": false,
+    "show_maps_or_satellite_imagery": false,
+    "verify_current_name_before_display": true,
+    "uncertain_identification_label": "Unconfirmed",
+    "preserve_original_book_place_name": true
+  },
+  "core_story_runtime_seconds": 43200,
+  "gita_expansion": {
+    "duration_seconds": 7200,
+    "parva": "Bhishma Parva (Parva 6)",
+    "included_within_master_runtime": true,
+    "adds_to_core_story_runtime": true,
+    "separate_parva": false,
+    "chapters": 18,
+    "requirements": [
+      "complete Krishna-Arjuna dialogue",
+      "all 18 chapters in canonical order",
+      "Arjuna's questions, doubts and emotional transformation",
+      "accurate Sanskrit source meaning with clear Hindi explanation",
+      "distinguish direct source text from interpretive explanation",
+      "Vishvarupa Darshana as a major cinematic sequence",
+      "no repetitive padding or invented doctrine"
+    ]
+  },
+  "total_runtime_seconds": 50400,
+  "target_clip_count_at_10_seconds": 5040,
+  "runtime_note": "12-hour core narrative plus a 2-hour expanded Bhagavad Gita segment inside Bhishma Parva (Parva 6), for 14 hours total. The separate pre-Shantanu bridge remains outside this runtime.",
+  "cinematography_director": {
+    "enabled": true,
+    "selection_locked": true,
+    "director_mode": "auto",
+    "cinematic_style": "imax",
+    "lens_selection": "ai",
+    "camera_movement": "adaptive",
+    "intensity_percent": 100,
+    "default_behavior": "AI selects motivated camera language shot-by-shot from story beat, emotion, scale, action, and continuity; avoid repetitive or unmotivated movement.",
+    "camera_movement_library": [
+      "drone_aerial",
+      "pan",
+      "tilt",
+      "push_in",
+      "pull_out",
+      "dolly",
+      "tracking_follow",
+      "crane_jib",
+      "orbit",
+      "zoom",
+      "rack_focus",
+      "static_tripod",
+      "handheld_controlled",
+      "wide_establishing",
+      "close_up",
+      "extreme_close_up"
+    ],
+    "lens_library_mm": [
+      18,
+      24,
+      35,
+      50,
+      85,
+      135
+    ],
+    "scene_adaptation": {
+      "battle": "Use readable geography, purposeful aerial and tracking shots, controlled kinetic movement, and grounded action coverage.",
+      "emotional_dialogue": "Favor motivated push-ins, restrained movement, expressive close-ups, and reaction shots.",
+      "divine_revelation": "Use expansive IMAX-scale framing, layered depth, controlled orbit or crane movement, and awe-driven wide compositions.",
+      "quiet_transition": "Use restrained movement or static framing; never add motion without story purpose."
+    },
+    "continuity_rules": [
+      "Preserve screen direction and spatial geography across connected shots.",
+      "Maintain character face, costume, body proportions, props, and lighting continuity.",
+      "Do not repeat the same camera move in adjacent shots without a clear reason.",
+      "Keep action readable; spectacle must not obscure story beats.",
+      "No on-screen text, subtitles, captions, logos, or watermarks in generated footage."
+    ],
+    "intensity_policy": "100% means maximum cinematic ambition and visual scale when the scene warrants it, not constant maximum camera movement; quiet and emotional scenes remain controlled.",
+    "quality_checks": [
+      "camera_movement_is_story_motivated",
+      "shot_sequence_has_visual_variety",
+      "screen_direction_is_consistent",
+      "action_geography_is_clear",
+      "lens_and_shot_size_match_emotional_purpose",
+      "no_unnecessary_camera_motion"
+    ]
+  },
+  "photorealism_human_authenticity": {
+    "enabled": true,
+    "priority": "highest",
+    "target": "premium photorealistic live-action theatrical CGI/VFX; footage should read as authentic photographed human performances and real physical environments, not visibly synthetic or animated.",
+    "human_cast_and_crowds": {
+      "authentic_human_appearance": true,
+      "unique_individual_faces": true,
+      "natural_facial_asymmetry": true,
+      "varied_age_body_type_skin_tone_and_features_appropriate_to_role": true,
+      "natural_skin_texture_and_pores": true,
+      "realistic_eyes_teeth_hair_hands_and_fabric": true,
+      "believable_micro_expressions_and_body_language": true,
+      "natural_gait_weight_and_balance": true,
+      "varied_non_synchronized_crowd_actions": true,
+      "background_people_must_not_look_like_clones_or_game_npcs": true,
+      "no_repeated_faces_or_duplicate_people": true,
+      "no_frozen_staring_or_uniform_looking_at_camera": true
+    },
+    "physical_world_and_vfx": {
+      "physically_plausible_lighting_and_shadows": true,
+      "realistic_material_response_and_surface_detail": true,
+      "grounded_contact_and_object_interaction": true,
+      "coherent_scale_perspective_and_depth": true,
+      "believable_cloth_hair_dust_smoke_fire_water_and_weather": true,
+      "realistic_motion_blur_and_camera_physics": true,
+      "vfx_must_integrate_seamlessly_with_live_action_plate": true,
+      "avoid_overprocessed_cgi_sheen": true
+    },
+    "reject_artifacts": [
+      "plastic_or_waxy_skin",
+      "porcelain_or_doll_faces",
+      "uncanny_valley_expressions",
+      "dead_or_glassy_eyes",
+      "rubber_or_weightless_motion",
+      "malformed_hands_or_extra_fingers",
+      "face_morphing_or_identity_drift",
+      "repeated_or_mirrored_crowd_members",
+      "synchronized_crowd_motion",
+      "floating_or_interpenetrating_objects",
+      "incorrect_contact_shadows",
+      "flicker_and_temporal_inconsistency",
+      "over-sharpened_or_fake_skin_detail",
+      "game_engine_or_cartoon_visual_language"
+    ],
+    "quality_gate": {
+      "inspect_every_clip_and_sequence": true,
+      "review_human_faces_and_crowd_repetition": true,
+      "review_motion_and_physical_interaction": true,
+      "review_temporal_consistency_frame_to_frame": true,
+      "reject_and_regenerate_failed_outputs_with_targeted_fixes": true,
+      "human_review_if_authenticity_is_uncertain": true,
+      "never_mark_unreviewed_generation_as_passed": true
+    },
+    "production_rule": "Prefer fewer convincing, individually directed background performers over huge visibly duplicated crowds. Build crowd scale with varied extras, layered staging, environmental depth, and carefully integrated VFX."
+  }
+}
